@@ -1,1 +1,1 @@
-# Introduction 
+[[MW:Introduction|MediaWiki]]
