@@ -1,6 +1,6 @@
 == ENFANCE ET DEBUTS ==
 
-Durant l'enfance de Ja, son père a mis de l'argent de côté et a construit un terrain de bascket dans leur jardin. Dans ce jardin, ils invitaient des jeunes de leur quartier et des quartiers alantours pour jouer et manger ensemble. C'est donc ici qu'il a commencé à jouer au bascket et qu'il s'est perfectionné grâce aux entreinements qu'il faisait avec son père.
+Durant l'enfance de Ja, son père a mis de l'argent de côté et a construit un terrain de bascket dans leur jardin. Dans ce jardin, ils invitaient des jeunes de leur quartier et des quartiers alantour pour jouer et manger ensemble. C'est donc ici qu'il a commencé à jouer au bascket et qu'il s'est perfectionné grâce aux entreinements qu'il faisait avec son père.
 
 [[https://github.com/MatisROMBI/travailR104/blob/main/Screen-Shot-2021-07-01-at-14.01.20.jpg|frame|Screen-Shot-2021-07-01-at-14.01.20.jpg]]
 
