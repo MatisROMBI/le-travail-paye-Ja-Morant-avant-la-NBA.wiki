@@ -6,6 +6,7 @@ Durant l'enfance de Ja, son père a mis de l'argent de côté et a construit un 
 
 Tous ces entreinements dans ce jardin l'ont rendu meilleur. Et cela c'est vu notmment lors de sa derrnière année de lycée où il s'est distingué par ses performances qui lui ont permis de devenir une figure reconnue dans le circuit local. 
 
+[[https://github.com/MatisROMBI/travailR104/blob/main/entreinement%20Ja%20Morant%20roues.gif|frame|entreinement%20Ja%20Morant%20roues.gif]]
 
 Mais malgrès ces progrès et son talents, sa taille et son poids ne l'avantageait pas. Les recrutteurs cherchaient des profils plus grands, plus lourds comme ils avaient l'habitude de voir en NBA. En effet en NBA la moyenne de poids et de taille est très élevée et dans ce sport cela fait très souvent la différence. A titre comparatif, la moyenne de taille d'un joueur NBA actuel est de 1,93m pour un poids moyen de 98kg, alors que Ja ne fait actuellement que 1m88 et 79kg. Mais il faut aussi prendre en compte qu'il a connu une poussée de croissance assez importante et à pris du poids entre le moment où il a commencé le basket et aujourd'hui.
 
@@ -14,4 +15,3 @@ Et c'est pour cette raison qu'il s'est retrouvé à jouer sur un terrain de seco
 En effet en NBA la moyenne de poids et de taille est très élevée et dans ce sport cela fait très souvent la différence. A titre comparatif, la moyenne de taille d'un joueur NBA actuel est de 1,93m pour un poids moyen de 98kg, alors que Ja ne fait actuellement que 1m88 et 79kg. Mais il faut aussi prendre en compte qu'il a connu une poussée de croissance assez importante et à pris du poids entre le moment où il a commencé le basket et aujourd'hui.
 
 
-[[https://github.com/MatisROMBI/travailR104/blob/main/entreinement%20Ja%20Morant%20roues.gif|frame|entreinement%20Ja%20Morant%20roues.gif]]
