@@ -2,8 +2,6 @@
 __NOTOC__
 == Sommaire ==
 
-[[https://github.com/MatisROMBI/travailR104/blob/main/JaMorantReadme.jpg|frame|JaMorantReadme.jpg]]
-
 ===[[Introduction|Introduction]]===
 
 ===[[Enfance et débuts|Enfance et débuts]]===
@@ -11,3 +9,5 @@ __NOTOC__
 ===[[Carriere universitaire et Entrée en NBA|Carriere universitaire et Entrée en NBA]]===
 
 ===[[La descente aux enfers|La descente aux enfers]]===
+
+[[https://github.com/MatisROMBI/travailR104/blob/main/JaMorantReadme.jpg|frame|JaMorantReadme.jpg]]
